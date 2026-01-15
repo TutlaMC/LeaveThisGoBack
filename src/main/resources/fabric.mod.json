@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "leavethisgoback",
+  "version": "${version}",
+  "name": "LeaveThisGoBack",
+  "description": "skibidi",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/leavethisgoback/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "net.tutla.leavethisgoback.client.LeaveThisGoBackDataGenerator"
+    ],
+    "client": [
+      "net.tutla.leavethisgoback.client.LeaveThisGoBackClient"
+    ],
+    "main": [
+      "net.tutla.leavethisgoback.LeaveThisGoBack"
+    ]
+  },
+  "mixins": [
+    "leavethisgoback.mixins.json",
+    {
+      "config": "leavethisgoback.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
