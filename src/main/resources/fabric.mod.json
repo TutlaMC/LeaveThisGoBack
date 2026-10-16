@@ -2,9 +2,10 @@
   "schemaVersion": 1,
   "id": "leavethisgoback",
   "version": "${version}",
+  "loader_version": "${loader_version}",
   "name": "LeaveThisGoBack",
-  "description": "skibidi",
-  "authors": [],
+  "description": "Double tap, go back.",
+  "authors": ["TutlaMC"],
   "contact": {},
   "license": "All-Rights-Reserved",
   "icon": "assets/leavethisgoback/icon.png",
@@ -30,6 +31,7 @@
   "depends": {
     "fabricloader": ">=${loader_version}",
     "fabric-api": "*",
+    "java": ">=25",
     "minecraft": "${minecraft_version}"
   }
 }

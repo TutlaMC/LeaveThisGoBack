@@ -4,8 +4,6 @@
   "package": "net.tutla.leavethisgoback.client.mixin",
   "compatibilityLevel": "JAVA_21",
   "client": [
-    "KeyBindingMixin",
-    "KeyBindingAccessor"
   ],
   "injectors": {
     "defaultRequire": 1
