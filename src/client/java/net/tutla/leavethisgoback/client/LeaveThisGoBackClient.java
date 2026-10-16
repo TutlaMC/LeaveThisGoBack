@@ -29,6 +29,7 @@ public class LeaveThisGoBackClient implements ClientModInitializer {
                     key
             );
 
+
             if (down && !prevState[i]) {
                 if (previousSelectedSlot == -1) {
                     previousSelectedSlot = client.player.getInventory().getSelectedSlot();
